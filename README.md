@@ -1,3 +1,4 @@
+```mermaid
 classDiagram
     class Main {
         +main(String[] args) void$
@@ -64,3 +65,4 @@ classDiagram
     Vehicle <|-- Truck
 
     Vehicle "0..*" o-- "0..1" Driver : assigned driver
+```
